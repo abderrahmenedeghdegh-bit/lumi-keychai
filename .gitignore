@@ -1,0 +1,9 @@
+# Arduino build products and local editor settings
+build/
+*.elf
+*.bin
+*.map
+*.hex
+.vscode/
+.DS_Store
+Thumbs.db
