@@ -28,6 +28,12 @@ A pocket-sized animated companion built around an ESP32-C3, an OLED display, and
 
 Check your particular board, display, and sensor documentation for their power requirements, logic levels, and GPIO restrictions. These pins and the I²C address can be changed at the top of the sketch.
 
+### Wiring diagram
+
+![LUMI wiring diagram showing the ESP32-C3, OLED, touch sensor, switch, charger module, and battery](docs/images/lumi-wiring.webp)
+
+*Diagram supplied for the project. Battery charging, protection, switching, and voltage regulation have not been verified; check the exact modules and board specifications before wiring or powering this circuit. The pin table above describes the firmware configuration.*
+
 ## Software setup
 
 1. Install Arduino IDE and the **ESP32 by Espressif Systems** board package.
@@ -61,7 +67,7 @@ The first short touch after sleep wakes LUMI. The sleep behavior is visual only:
 
 ```text
 firmware/Lumi_Studio/Lumi_Studio.ino  ESP32 firmware and local dashboard
-LICENSE                              GNU GPL version 3
+docs/images/lumi-wiring.webp         Wiring diagram\nLICENSE                              GNU GPL version 3
 README.md                            Setup and usage
 ```
 
